@@ -12,6 +12,11 @@ function detect(save)
     return true
 end
 
+-- Checked against "save_versions" in the manifest.
+function save_version(save)
+    return "1"
+end
+
 function before_save(save)
     local file = save:file(SAVE)
     file:set(layout.checksum, "u32", layout.checksumOf(file))
