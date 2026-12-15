@@ -1,4 +1,4 @@
-"""Writes samples/save/tour.dat, a save the Feature Tour editor can open with savetinker-cli."""
+"""Writes samples/feature-tour/save/tour.dat, a save the Feature Tour editor can open with savetinker-cli."""
 import pathlib
 import struct
 import zlib

@@ -3,7 +3,10 @@ local items = st.json.decode(st.data("data/items.json"))
 
 function detect(save)
     if not save:has(SAVE) then return false, "No " .. SAVE .. " in this save." end
-    return save:file(SAVE):bytes(0, 4) == "SAVE"
+    local file = save:file(SAVE)
+    -- bytes() errors past the end of the file, so check the size first.
+    if file:size() < 0x40 + #items * 2 or file:bytes(0, 4) ~= "SAVE" then return false, SAVE .. " is not a My Game save." end
+    return true
 end
 
 function before_save(save)
