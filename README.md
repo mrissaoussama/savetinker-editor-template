@@ -15,7 +15,7 @@ Template for a repository of [SaveTinker](https://github.com/mrissaoussama/SaveT
 
 - Windows: `savetinker-cli.exe` is in `SaveTinker-windows.zip` on the
   [releases page](https://github.com/mrissaoussama/SaveTinker/releases).
-- Linux and macOS: build SaveTinker from source with CMake; `scripts/build.sh pc` puts the CLI in `build/pc/tools/cli/`.
+- Linux and macOS: build SaveTinker from source with CMake. `scripts/build.sh pc` puts the CLI in `build/pc/tools/cli/`.
 
 ```sh
 python samples/my-game/make_sample.py
